@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "description": "Pipes crawl across your terminal, in Rust",
+    "homepage": "https://github.com/Zukioralian/omni-pipes",
+    "license": "MIT",
+    "url": "https://github.com/Zukioralian/omni-pipes/releases/download/v0.1.0/omni-pipes-x86_64-pc-windows-gnu.tar.gz",
+    "hash": "754fa53693f4e99ea50fd7c4c1e921d49ba78b75f394bb07f4d920b266cb940e",
+    "bin": "omni-pipes.exe",
+    "checkver": {
+        "github": "https://github.com/Zukioralian/omni-pipes"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Zukioralian/omni-pipes/releases/download/v$version/omni-pipes-x86_64-pc-windows-gnu.tar.gz"
+    }
+}
