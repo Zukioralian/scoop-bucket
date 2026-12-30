@@ -1,10 +1,10 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "System information in the terminal, fast",
     "homepage": "https://github.com/Zukioralian/omni-fetch",
     "license": "MIT",
-    "url": "https://github.com/Zukioralian/omni-fetch/releases/download/v0.2.1/omni-fetch-windows-x86_64-msvc.zip",
-    "hash": "8c86092ebf9530a9cc810b3fe58c2f14baa73890012e28ac7747190009037fdc",
+    "url": "https://github.com/Zukioralian/omni-fetch/releases/download/v0.2.2/omni-fetch-windows-x86_64-msvc.zip",
+    "hash": "e4b124d3d0836cdf0d0b8afeaee6d8dd6df64ff01297213b3343316fb366b6b5",
     "bin": "omni-fetch.exe",
     "checkver": {
         "github": "https://github.com/Zukioralian/omni-fetch"
