@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "A bonsai tree that grows in your terminal, in Rust",
     "homepage": "https://github.com/Zukioralian/zenbonsai",
     "license": "MIT",
-    "url": "https://github.com/Zukioralian/zenbonsai/releases/download/v0.2.0/omni-bonsai-x86_64-pc-windows-gnu.tar.gz",
-    "hash": "e7c2f943209eef53d490622129b22dddc2f28f8013f99e195b846c94dfd82b8a",
+    "url": "https://github.com/Zukioralian/zenbonsai/releases/download/v0.2.1/zenbonsai-x86_64-pc-windows-gnu.tar.gz",
+    "hash": "c4a65dd596738c6ef19fcdd8cc2d4b23ea3bd1d7bed863ee05eaf7a464922c36",
     "bin": [
         [
-            "omni-bonsai.exe",
+            "zenbonsai.exe",
             "zenbonsai"
         ]
     ],
